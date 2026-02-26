@@ -1,0 +1,16 @@
+click>=8.1.8
+# Keep crewai at version 0.130.0 (assignment constraint).
+crewai==0.130.0
+
+# API
+fastapi==0.110.3
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+
+# Config
+python-dotenv==1.0.1
+
+# PDF parsing
+pypdf>=5.0.0,<6.0.0
+
+# Provider SDKs are optional; CrewAI uses LiteLLM internally.
